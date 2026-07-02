@@ -64,50 +64,50 @@ function ErrorCases() {
 
             <div className="bg-white dark:bg-gray-800 shadow-xs rounded-xl">
               <div className="p-3 overflow-x-auto">
-                <table className="table-auto w-full dark:text-gray-300">
+                <table className="table-auto w-full min-w-[1280px] whitespace-nowrap dark:text-gray-300">
                   <thead className="text-xs uppercase text-gray-400 dark:text-gray-500 bg-gray-50 dark:bg-gray-700/50 rounded-xs">
                     <tr>
-                      <th className="p-2"><div className="font-semibold text-left">案例标题</div></th>
-                      <th className="p-2"><div className="font-semibold text-left">来源 Agent</div></th>
-                      <th className="p-2"><div className="font-semibold text-left">用户输入摘要</div></th>
-                      <th className="p-2"><div className="font-semibold text-left">错误类型</div></th>
-                      <th className="p-2"><div className="font-semibold text-center">风险等级</div></th>
-                      <th className="p-2"><div className="font-semibold text-left">失败原因</div></th>
-                      <th className="p-2"><div className="font-semibold text-left">优化方向</div></th>
-                      <th className="p-2"><div className="font-semibold text-center">状态</div></th>
+                      <th className="p-2 whitespace-nowrap"><div className="font-semibold text-left">案例标题</div></th>
+                      <th className="p-2 whitespace-nowrap"><div className="font-semibold text-left">来源 Agent</div></th>
+                      <th className="p-2 whitespace-nowrap"><div className="font-semibold text-left">用户输入摘要</div></th>
+                      <th className="p-2 whitespace-nowrap"><div className="font-semibold text-left">错误类型</div></th>
+                      <th className="p-2 whitespace-nowrap"><div className="font-semibold text-center">风险等级</div></th>
+                      <th className="p-2 whitespace-nowrap"><div className="font-semibold text-left">失败原因</div></th>
+                      <th className="p-2 whitespace-nowrap"><div className="font-semibold text-left">优化方向</div></th>
+                      <th className="p-2 whitespace-nowrap"><div className="font-semibold text-center">状态</div></th>
                     </tr>
                   </thead>
                   <tbody className="text-sm font-medium divide-y divide-gray-100 dark:divide-gray-700/60">
                     {errorCases.map((item) => (
                       <tr key={item.title}>
-                        <td className="p-2">
+                        <td className="p-2 whitespace-nowrap">
                           <div className="text-gray-800 dark:text-gray-100">{item.title}</div>
                         </td>
-                        <td className="p-2">
+                        <td className="p-2 whitespace-nowrap">
                           <div className="text-gray-600 dark:text-gray-400">{item.agent}</div>
                         </td>
-                        <td className="p-2">
+                        <td className="p-2 whitespace-nowrap">
                           <div className="text-gray-600 dark:text-gray-400">{item.userInput}</div>
                         </td>
-                        <td className="p-2">
+                        <td className="p-2 whitespace-nowrap">
                           <div className="text-gray-600 dark:text-gray-400">{item.errorType}</div>
                         </td>
-                        <td className="p-2">
+                        <td className="p-2 whitespace-nowrap">
                           <div className="text-center">
-                            <span className={`text-xs font-medium px-2 py-0.5 rounded-full ${riskLevelStyles[item.riskLevel]}`}>
+                            <span className={`inline-flex items-center whitespace-nowrap text-xs font-medium px-2 py-0.5 rounded-full ${riskLevelStyles[item.riskLevel]}`}>
                               {item.riskLevel}
                             </span>
                           </div>
                         </td>
-                        <td className="p-2">
+                        <td className="p-2 whitespace-nowrap">
                           <div className="text-gray-600 dark:text-gray-400">{item.failureReason}</div>
                         </td>
-                        <td className="p-2">
+                        <td className="p-2 whitespace-nowrap">
                           <div className="text-gray-600 dark:text-gray-400">{item.optimization}</div>
                         </td>
-                        <td className="p-2">
+                        <td className="p-2 whitespace-nowrap">
                           <div className="text-center">
-                            <span className={`text-xs font-medium px-2 py-0.5 rounded-full ${caseStatusStyles[item.status]}`}>
+                            <span className={`inline-flex items-center whitespace-nowrap text-xs font-medium px-2 py-0.5 rounded-full ${caseStatusStyles[item.status]}`}>
                               {item.status}
                             </span>
                           </div>
